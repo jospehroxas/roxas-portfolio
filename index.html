@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f7f4">
+<title>Joseph — Software Developer & Security Researcher</title>
+<meta name="description" content="Joseph is a computer science student building full-stack web apps and researching adaptive machine learning for network security.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Joseph, home"><span class="brand-mark">J</span><span>Joseph<span class="brand-dot">.</span></span></a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Open navigation"><span></span><span></span></button>
+  <nav id="nav" class="nav" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a><a href="#repos" id="repos-link" hidden>GitHub</a><a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Switch to dark mode" title="Toggle color theme"><span aria-hidden="true">◐</span></button>
+  </nav>
+</header>
+
+<main id="main">
+  <section id="home" class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> COMPUTER SCIENCE · LAGUNA, PH</p>
+        <h1>Building for the<br><span class="serif-accent">signals beneath</span><br>the surface.</h1>
+        <p class="bio">I’m Joseph, a developer and security researcher turning complex problems into useful software. Currently exploring adaptive machine learning for network defense.</p>
+        <div class="cta"><a class="btn" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-meta"><span>Currently studying at <strong>NU Laguna</strong></span><span class="meta-separator"></span><span>Open to meaningful collaborations</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-topline"><span>LIVE TRAFFIC ANALYSIS</span><span class="chart-live"><i></i> SIMULATED</span></div>
+        <div class="chart-wrap"><canvas id="stream" role="img" aria-label="Animated simulated network traffic chart showing normal activity and detected anomalies"></canvas><div class="chart-label chart-label-top">ANOMALY DETECTED</div><div class="chart-label chart-label-bottom">BASELINE</div></div>
+        <div class="chart-controls"><div class="chart-legend"><span><i class="legend-normal"></i> Normal traffic</span><span><i class="legend-anomaly"></i> Anomaly</span></div><button id="chart-toggle" class="chart-toggle" type="button" aria-pressed="false">Pause animation <span aria-hidden="true">Ⅱ</span></button></div>
+        <div class="visual-caption"><span>01 / 03</span><span>Pattern recognition in motion</span><span>↗</span></div>
+      </div>
+      <div class="hero-index" aria-hidden="true">PORTFOLIO — 2026</div>
+    </div>
+    <a class="scroll-cue" href="#projects" aria-label="Scroll to selected work"><span></span> SCROLL TO EXPLORE</a>
+  </section>
+
+  <section id="projects" class="section projects-section">
+    <div class="section-heading"><div><p class="eyebrow">SELECTED WORK <span class="heading-line"></span> 2024 — 2026</p><h2>Ideas, <span class="serif-accent">made tangible.</span></h2></div><p class="section-intro">A selection of research and products shaped by curiosity, craft, and a bias toward building.</p></div>
+    <div class="project-toolbar"><div id="project-filters" class="filter-list" role="group" aria-label="Filter projects"><button class="filter-btn active" data-filter="all" aria-pressed="true">All work <span id="all-count">02</span></button><button class="filter-btn" data-filter="research" aria-pressed="false">Research</button><button class="filter-btn" data-filter="product" aria-pressed="false">Product</button></div><p class="project-count"><span id="visible-count">02</span> PROJECTS</p></div>
+    <div id="project-list" class="project-grid"></div>
+  </section>
+
+  <section id="about" class="about-section">
+    <div class="about-inner"><div class="about-label"><p class="eyebrow">A LITTLE ABOUT ME</p><figure class="portrait-card"><div class="portrait-frame"><img src="assets/joseph-roxas.jpg" alt="Portrait of Joseph Roxas" width="600" height="600" loading="lazy"></div><figcaption><span class="portrait-name">Joseph Roxas</span><span class="portrait-role">Developer · Security Researcher</span></figcaption></figure><div class="about-index">02 <span>/ 03</span></div></div><div class="about-copy"><h2>Curious by nature.<br><span class="serif-accent">Grounded in impact.</span></h2><p>I’m a third-year Computer Science student at NU Laguna. My work sits at the intersection of software engineering and machine learning, with a focus on tools that make the digital world more resilient.</p><p>Outside the terminal, I’m drawn to thoughtful interfaces, clear communication, and the small details that make technology feel human.</p><div class="stat-row"><div><strong>03<span>rd</span></strong><small>YEAR CS STUDENT</small></div><div><strong>02</strong><small>FEATURED PROJECTS</small></div><div><strong>∞</strong><small>QUESTIONS TO ASK</small></div></div></div></div>
+  </section>
+
+  <section id="repos" class="section repos-section" hidden><div class="section-heading"><div><p class="eyebrow">FROM THE WORKBENCH</p><h2>Latest on <span class="serif-accent">GitHub.</span></h2></div></div><p id="repo-status" class="muted" role="status">Loading repositories…</p><div id="repo-list" class="project-grid"></div></section>
+
+  <section id="contact" class="contact-section"><div class="contact-inner"><div><p class="eyebrow">HAVE A GOOD PROBLEM?</p><h2>Let’s make<br><span class="serif-accent">something matter.</span></h2><p class="contact-copy">Have a project, a question, or an interesting challenge? I’d like to hear about it.</p></div><form id="contact-form" novalidate>
+      <div class="form-row"><div class="field"><label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Jane Smith" autocomplete="name" required><p class="error" data-for="name"></p></div><div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required><p class="error" data-for="email"></p></div></div>
+      <div class="field"><label for="message">What’s on your mind?</label><textarea id="message" name="message" rows="4" placeholder="Tell me a little about it…" required></textarea><p class="error" data-for="message"></p></div>
+      <button class="btn" type="submit">Prepare email <span aria-hidden="true">↗</span></button><p class="form-note">Your email app will open with your message ready to send.</p><p id="form-alert" class="alert" role="status" hidden></p>
+    </form></div></section>
+</main>
+
+<footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">J</span><span>Joseph<span class="brand-dot">.</span></span></a><p>Thoughtfully made, one line at a time.</p><div class="footer-right"><span>© <span id="year"></span> Joseph</span><a href="#home">Back to top ↑</a></div></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
