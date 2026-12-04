@@ -36,3 +36,4 @@ Then open `http://localhost:8000`.
 This static site is deployed on Vercel.
 
 **Live site:** [roxas-portfolio-mu.vercel.app](https://roxas-portfolio-mu.vercel.app/)
+**Github repository:** [jospehroxas/roxas-portfolio](https://github.com/jospehroxas/roxas-portfolio)
