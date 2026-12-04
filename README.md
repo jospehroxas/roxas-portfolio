@@ -22,17 +22,17 @@ python3 -m http.server 8000
 
 Then open `http://localhost:8000`.
 
-## Personalize before publishing
+## Customization
 
 1. Replace `assets/joseph-roxas.jpg` to use a different portrait. The About section displays this photo.
 2. Edit the biography, location, and contact copy in `index.html`.
 3. Update the `PROJECTS` array in `js/script.js` with current descriptions, technologies, categories, and public links.
 4. Set `GITHUB_USERNAME` in `js/script.js` to enable the live public repository section.
 5. Set `CONTACT_EMAIL` in `js/script.js` to enable the email-app handoff. The form does not send or store messages on a server.
-6. Replace the deployment link below with the live address after publishing.
+6. The site is deployed on Vercel; the live link is below.
 
 ## Deployment
 
-This is a static site and can be hosted on GitHub Pages or another static host. For GitHub Pages, choose the repository's `main` branch and root folder in **Settings → Pages**.
+This static site is deployed on Vercel.
 
-**Live site:** Add the deployed URL here.
+**Live site:** [roxas-portfolio-mu.vercel.app](https://roxas-portfolio-mu.vercel.app/)
